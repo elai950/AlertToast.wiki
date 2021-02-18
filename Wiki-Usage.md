@@ -88,6 +88,12 @@ struct ContentView: View{
 
 ### Properties and Parameters
 
+`displayMode`
+
+There are 2 display modes right now:
+- **Alert:** (Default) an alert that similar to Apple's Music alerts when you add a song to your library.
+- **HUD:** HUD is a toast that drops from the top of the screen (like when connecting Airpods to iPhone).
+
 `type`
 
 There are 6 available alert types:
@@ -116,7 +122,7 @@ As you guessed, this is an Optional Boolean to decide if you want a bold title. 
 **A full AlertToast initialization:**
 
 ```swift
-AlertToast(type: AlertType, title: Optional(String), subTitle: Optional(String), titleFont: Optional(Font), subTitleFont: Optional(Font), boldTitle: Optional(Bool))
+AlertToast(displayMode: .alert/.hud, type: AlertType, title: Optional(String), subTitle: Optional(String), titleFont: Optional(Font), subTitleFont: Optional(Font), boldTitle: Optional(Bool))
 ```
 
 ---
